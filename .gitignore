@@ -1,0 +1,5 @@
+# Ignore plaintext members file
+members.json
+node_nodules
+
+
