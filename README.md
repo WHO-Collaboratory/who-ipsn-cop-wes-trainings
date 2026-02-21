@@ -1,4 +1,5 @@
-## COP WES Trainings
+
+## who-ipsn-cop-wes-trainings
 
 COP WES Trainings is a collection of all the Waterwater and Environmental Surveillance across the globe.
 
